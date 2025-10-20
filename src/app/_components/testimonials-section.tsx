@@ -52,7 +52,7 @@ export function TestimonialsSection() {
           {testimonials.map((testimonial, index) => (
             <div key={index} className="space-y-6">
               <Quote className="w-12 h-12 text-primary" />
-              <p className="text-lg text-foreground leading-relaxed italic">"{testimonial.quote}"</p>
+              <p className="text-lg text-foreground leading-relaxed italic">&ldquo;{testimonial.quote}&rdquo;</p>
               <div className="space-y-1">
                 <div className="font-bold text-foreground">{testimonial.author}</div>
                 <div className="text-sm text-primary">{testimonial.role}</div>
